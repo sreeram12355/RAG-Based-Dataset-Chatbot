@@ -1,0 +1,8 @@
+pandas
+numpy
+sentence-transformers
+faiss-cpu
+streamlit
+groq
+ollama
+python-dotenv
